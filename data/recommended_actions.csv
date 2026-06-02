@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,GRO031,automate,42,13.8,Ready
+ACT0002,GRO007,document,42,5.9,Ready
+ACT0003,GRO026,validate,29,12.3,In Review
+ACT0004,GRO010,automate,10,17.8,Proposed
+ACT0005,GRO010,validate,14,4.5,Proposed
+ACT0006,GRO027,escalate,20,8.9,In Review
+ACT0007,GRO011,escalate,39,23.3,Ready
+ACT0008,GRO016,validate,27,14.4,Ready
+ACT0009,GRO031,automate,40,15.3,Ready
+ACT0010,GRO023,prioritize,38,4.2,Complete
+ACT0011,GRO012,validate,40,18.7,Proposed
+ACT0012,GRO023,prioritize,16,21.4,In Review
+ACT0013,GRO007,monitor,28,17.0,Ready
+ACT0014,GRO010,document,32,16.7,Proposed
+ACT0015,GRO006,document,34,5.2,In Review
+ACT0016,GRO012,validate,28,14.0,Proposed
+ACT0017,GRO008,validate,40,13.7,In Review
+ACT0018,GRO007,document,18,16.0,In Review
+ACT0019,GRO034,prioritize,15,13.7,Complete
+ACT0020,GRO029,validate,20,8.9,Ready
+ACT0021,GRO034,automate,42,19.4,Complete
+ACT0022,GRO010,escalate,28,20.2,In Review
+ACT0023,GRO026,automate,31,6.1,Proposed
+ACT0024,GRO028,escalate,32,3.6,Proposed
+ACT0025,GRO016,prioritize,34,8.3,Complete
+ACT0026,GRO022,monitor,35,9.8,In Review
+ACT0027,GRO028,validate,17,9.0,Ready
+ACT0028,GRO024,validate,34,16.2,Proposed
+ACT0029,GRO004,escalate,35,6.3,Proposed
+ACT0030,GRO032,monitor,27,20.4,Proposed
+ACT0031,GRO028,escalate,4,16.9,Complete
+ACT0032,GRO032,prioritize,33,4.6,Proposed
+ACT0033,GRO008,escalate,24,10.9,Ready
+ACT0034,GRO009,document,41,19.8,Proposed
+ACT0035,GRO027,validate,43,5.7,Ready
+ACT0036,GRO020,escalate,33,20.0,In Review
+ACT0037,GRO001,monitor,12,6.4,Proposed
+ACT0038,GRO032,prioritize,17,13.8,In Review
+ACT0039,GRO022,document,21,4.5,In Review
+ACT0040,GRO019,automate,20,8.4,Proposed
+ACT0041,GRO024,prioritize,21,14.5,Complete
+ACT0042,GRO023,automate,29,18.9,In Review
+ACT0043,GRO026,prioritize,6,6.0,Complete
+ACT0044,GRO004,monitor,24,23.0,Ready
+ACT0045,GRO010,automate,21,18.2,In Review
+ACT0046,GRO013,document,22,6.7,Ready
+ACT0047,GRO036,automate,12,5.9,Complete
+ACT0048,GRO003,validate,21,9.6,Proposed
+ACT0049,GRO021,escalate,18,18.1,Proposed
+ACT0050,GRO009,validate,39,18.1,Complete
+ACT0051,GRO023,monitor,16,3.8,Ready
+ACT0052,GRO022,monitor,40,2.3,Proposed
+ACT0053,GRO025,validate,35,3.1,In Review
+ACT0054,GRO002,automate,20,13.5,Ready
+ACT0055,GRO029,document,8,5.1,In Review
+ACT0056,GRO030,escalate,19,14.0,Ready
+ACT0057,GRO016,document,7,20.0,Proposed
+ACT0058,GRO018,document,7,19.6,In Review
+ACT0059,GRO019,monitor,12,21.3,In Review
+ACT0060,GRO034,automate,40,8.5,In Review
+ACT0061,GRO012,automate,37,22.1,Ready
+ACT0062,GRO007,prioritize,12,18.6,Ready
+ACT0063,GRO025,prioritize,15,8.1,In Review
+ACT0064,GRO032,prioritize,40,18.8,Ready
+ACT0065,GRO014,monitor,32,23.9,Proposed
+ACT0066,GRO014,validate,36,19.8,Ready
+ACT0067,GRO003,prioritize,32,14.6,Proposed
+ACT0068,GRO035,prioritize,37,17.8,Ready
+ACT0069,GRO008,escalate,13,11.3,Proposed
+ACT0070,GRO002,automate,29,10.6,Ready
+ACT0071,GRO022,validate,34,9.8,Complete
+ACT0072,GRO028,monitor,33,12.4,Proposed
+ACT0073,GRO024,document,16,12.3,Ready
+ACT0074,GRO026,escalate,36,19.9,In Review
+ACT0075,GRO011,monitor,31,22.7,Proposed
+ACT0076,GRO025,automate,8,23.0,Proposed
+ACT0077,GRO036,document,20,9.6,Complete
+ACT0078,GRO027,monitor,40,23.4,Ready
+ACT0079,GRO025,monitor,40,6.5,Complete
+ACT0080,GRO015,monitor,5,12.7,In Review
+ACT0081,GRO013,prioritize,8,21.8,Proposed
+ACT0082,GRO035,monitor,40,21.2,Proposed
+ACT0083,GRO031,automate,14,9.9,Complete
+ACT0084,GRO028,automate,19,9.6,Proposed
+ACT0085,GRO003,prioritize,39,3.2,Ready
+ACT0086,GRO036,document,6,8.8,In Review
+ACT0087,GRO023,document,26,9.2,Ready
+ACT0088,GRO030,prioritize,35,14.5,Complete
+ACT0089,GRO011,document,36,9.1,Complete
+ACT0090,GRO015,automate,24,5.1,Complete
+ACT0091,GRO011,automate,6,17.9,Ready
+ACT0092,GRO025,escalate,19,15.6,Complete
+ACT0093,GRO007,automate,25,23.6,Proposed
+ACT0094,GRO036,automate,44,23.4,Proposed
+ACT0095,GRO009,automate,15,14.9,In Review
+ACT0096,GRO012,validate,31,19.3,Ready
+ACT0097,GRO024,prioritize,4,17.0,Proposed
+ACT0098,GRO010,validate,13,7.8,Ready
+ACT0099,GRO033,automate,43,10.5,In Review
+ACT0100,GRO019,document,10,12.4,In Review
+ACT0101,GRO036,validate,41,16.9,In Review
+ACT0102,GRO014,automate,24,4.2,In Review
+ACT0103,GRO010,escalate,43,22.7,Complete
+ACT0104,GRO007,document,3,18.6,Ready
+ACT0105,GRO015,prioritize,36,21.3,In Review
+ACT0106,GRO035,monitor,33,4.9,Proposed
+ACT0107,GRO023,document,43,6.7,Complete
+ACT0108,GRO011,validate,19,21.8,Proposed
+ACT0109,GRO006,document,39,11.0,In Review
+ACT0110,GRO010,validate,34,13.8,Ready
+ACT0111,GRO025,document,28,7.7,Complete
+ACT0112,GRO003,monitor,38,15.9,Ready
+ACT0113,GRO011,escalate,15,11.3,In Review
+ACT0114,GRO012,validate,12,21.3,Ready
+ACT0115,GRO024,document,30,16.2,Proposed
+ACT0116,GRO023,monitor,17,10.8,Complete
+ACT0117,GRO033,prioritize,19,9.0,Complete
+ACT0118,GRO007,escalate,26,7.9,In Review
+ACT0119,GRO007,automate,31,6.1,In Review
+ACT0120,GRO033,escalate,33,23.0,Ready
+ACT0121,GRO008,automate,39,15.8,In Review
+ACT0122,GRO036,escalate,34,7.3,In Review
+ACT0123,GRO027,monitor,35,20.7,In Review
+ACT0124,GRO013,prioritize,20,22.4,Proposed
+ACT0125,GRO016,automate,6,5.8,Ready
+ACT0126,GRO010,escalate,28,5.8,Proposed
+ACT0127,GRO036,document,29,3.8,Proposed
+ACT0128,GRO009,validate,5,8.0,Proposed
+ACT0129,GRO030,prioritize,31,9.9,Complete
+ACT0130,GRO027,automate,32,6.9,Proposed
+ACT0131,GRO023,automate,8,23.2,In Review
+ACT0132,GRO016,validate,19,17.8,In Review
+ACT0133,GRO006,escalate,25,15.6,Complete
+ACT0134,GRO017,validate,10,4.0,Complete
+ACT0135,GRO035,escalate,33,23.9,In Review
+ACT0136,GRO014,prioritize,42,15.7,Proposed
+ACT0137,GRO010,monitor,11,10.3,In Review
+ACT0138,GRO002,monitor,8,3.4,In Review
+ACT0139,GRO034,validate,41,9.2,Proposed
+ACT0140,GRO017,monitor,42,21.5,Proposed
+ACT0141,GRO033,prioritize,19,3.8,Proposed
+ACT0142,GRO024,validate,17,6.2,Complete
+ACT0143,GRO009,escalate,10,18.5,Complete
+ACT0144,GRO032,monitor,36,19.2,In Review
+ACT0145,GRO024,monitor,25,6.4,Complete
+ACT0146,GRO018,automate,22,13.2,In Review
+ACT0147,GRO004,document,11,20.7,Proposed
+ACT0148,GRO029,escalate,4,20.9,In Review
+ACT0149,GRO020,prioritize,18,5.1,Complete
+ACT0150,GRO007,monitor,38,16.8,Proposed
+ACT0151,GRO025,automate,27,2.9,Complete
+ACT0152,GRO023,escalate,10,9.6,In Review
+ACT0153,GRO014,monitor,21,14.4,Proposed
+ACT0154,GRO018,document,41,11.3,Proposed
+ACT0155,GRO001,document,39,11.0,Proposed
+ACT0156,GRO008,automate,26,15.3,Ready
+ACT0157,GRO035,validate,3,13.7,Ready
+ACT0158,GRO036,document,22,18.6,Proposed
+ACT0159,GRO011,validate,39,15.6,Proposed
+ACT0160,GRO026,escalate,27,15.9,Ready
+ACT0161,GRO002,prioritize,16,11.5,In Review
+ACT0162,GRO028,escalate,19,17.0,Proposed
+ACT0163,GRO021,monitor,34,8.3,Complete
+ACT0164,GRO007,escalate,42,16.9,In Review
+ACT0165,GRO011,validate,14,16.9,In Review
+ACT0166,GRO007,prioritize,41,24.0,In Review
+ACT0167,GRO014,prioritize,9,14.0,Ready
+ACT0168,GRO018,automate,15,10.3,Ready
+ACT0169,GRO025,validate,43,14.3,In Review
+ACT0170,GRO010,prioritize,43,11.1,In Review
+ACT0171,GRO032,document,10,18.3,Ready
+ACT0172,GRO022,document,36,4.0,Proposed
+ACT0173,GRO018,document,41,19.6,Ready
+ACT0174,GRO018,escalate,23,22.6,Ready
+ACT0175,GRO014,prioritize,19,12.8,Ready
+ACT0176,GRO022,automate,26,7.6,In Review
+ACT0177,GRO005,monitor,7,16.1,In Review
+ACT0178,GRO027,prioritize,41,13.0,In Review
+ACT0179,GRO015,monitor,36,14.0,In Review
+ACT0180,GRO007,monitor,29,23.6,In Review
+ACT0181,GRO007,document,28,14.6,Complete
+ACT0182,GRO030,validate,42,2.2,In Review
+ACT0183,GRO027,document,39,4.4,Complete
+ACT0184,GRO005,document,15,6.7,In Review
+ACT0185,GRO031,escalate,32,23.8,Ready
+ACT0186,GRO028,prioritize,15,12.2,Complete
+ACT0187,GRO034,escalate,29,16.8,In Review
+ACT0188,GRO011,validate,36,4.5,Proposed
+ACT0189,GRO033,monitor,10,10.1,In Review
+ACT0190,GRO033,validate,15,19.8,Proposed
+ACT0191,GRO017,validate,22,12.0,Complete
+ACT0192,GRO027,prioritize,22,15.3,In Review
+ACT0193,GRO001,monitor,12,20.0,In Review
+ACT0194,GRO016,automate,12,15.0,Complete
+ACT0195,GRO011,escalate,27,23.8,In Review
+ACT0196,GRO021,escalate,11,5.1,Proposed
+ACT0197,GRO022,monitor,10,2.8,Proposed
+ACT0198,GRO033,automate,43,16.5,In Review
+ACT0199,GRO019,validate,36,13.0,In Review
+ACT0200,GRO005,automate,5,5.3,Ready
+ACT0201,GRO035,prioritize,26,2.9,Complete
+ACT0202,GRO021,monitor,20,11.3,Ready
+ACT0203,GRO030,monitor,10,3.2,In Review
+ACT0204,GRO032,monitor,17,18.7,Complete
+ACT0205,GRO013,document,32,7.5,Complete
+ACT0206,GRO009,automate,23,12.4,Complete
+ACT0207,GRO001,escalate,43,16.9,Ready
+ACT0208,GRO002,validate,19,17.6,Ready
+ACT0209,GRO031,document,36,16.9,In Review
+ACT0210,GRO019,escalate,30,13.5,Proposed
+ACT0211,GRO031,prioritize,28,22.2,Ready
+ACT0212,GRO032,document,12,15.2,Complete
+ACT0213,GRO022,escalate,37,11.7,In Review
+ACT0214,GRO015,validate,39,23.3,Ready
+ACT0215,GRO010,automate,27,12.9,In Review
+ACT0216,GRO001,automate,15,20.7,In Review
+ACT0217,GRO027,prioritize,43,19.1,Proposed
+ACT0218,GRO013,escalate,26,15.0,Complete
+ACT0219,GRO030,document,6,3.4,Ready
+ACT0220,GRO012,validate,22,23.8,Proposed

@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+GRO003,Growth opportunity 3,Core,112.93,53.4,77.8,1018024
+GRO009,Growth opportunity 9,Growth,100.73,50.1,79.6,883706
+GRO016,Growth opportunity 16,Core,96.98,51.8,80.2,819558
+GRO006,Growth opportunity 6,Strategic,93.68,53.7,80.0,755306
+GRO011,Growth opportunity 11,Growth,92.18,50.4,82.9,776422
+GRO027,Growth opportunity 27,Watch,87.00,50.1,80.7,696769
+GRO031,Growth opportunity 31,Core,85.55,51.2,80.5,665867
+GRO020,Growth opportunity 20,Watch,83.57,49.1,81.2,659762
+GRO001,Growth opportunity 1,Strategic,83.43,54.2,78.5,601571
+GRO035,Growth opportunity 35,Strategic,80.73,46.4,79.8,637318
+GRO021,Growth opportunity 21,Core,80.26,50.1,80.8,602080
+GRO002,Growth opportunity 2,Strategic,79.80,50.1,80.1,593421
+GRO018,Growth opportunity 18,Core,79.60,50.5,79.7,585264
+GRO022,Growth opportunity 22,Core,78.10,54.3,80.2,533618
+GRO034,Growth opportunity 34,Core,77.81,48.1,80.6,585126
+GRO024,Growth opportunity 24,Core,77.11,53.4,79.6,524553
+GRO014,Growth opportunity 14,Strategic,76.71,53.8,80.0,517317
+GRO036,Growth opportunity 36,Core,75.87,50.2,80.3,537916
+GRO005,Growth opportunity 5,Growth,75.74,52.2,79.8,517089
+GRO017,Growth opportunity 17,Watch,74.53,50.5,80.7,518831
+GRO015,Growth opportunity 15,Watch,73.49,52.6,79.6,481132
+GRO033,Growth opportunity 33,Core,72.99,53.2,80.4,472510
+GRO012,Growth opportunity 12,Strategic,71.26,52.2,81.9,463349
+GRO026,Growth opportunity 26,Growth,71.13,50.3,80.6,472313
+GRO030,Growth opportunity 30,Growth,70.78,50.1,79.7,464916
