@@ -1,7 +1,6 @@
 # Status
 
-- Project: Real Estate AI Growth Product Lab
-- GitHub: https://github.com/Saurav-Kanegaonkar/Real-Estate-AI-Growth-Product-Lab
-- Status: complete
-- Resume Link Ready: Yes
-- Last update: Created to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Status: upgraded through the Portfolio Artifact Upgrade Workflow.
+- Artifact type: AI-native growth PM lab with funnel diagnostics, PRD surface, and experiment command center.
+- Data: deterministic synthetic product telemetry and research signals, documented in the README and methodology.
+- Public README: written in company-domain language without the target company name.

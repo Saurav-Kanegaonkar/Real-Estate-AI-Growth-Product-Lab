@@ -1,0 +1,13 @@
+customer_segment,channel,campaign_starts,leads,appointments,cost_per_lead,appointment_yield,revenue
+Brokerage team,Facebook zip ads,604,1406,165,31.09,27.3,119464.6
+Solo agent,Facebook zip ads,477,1159,124,36.46,26.0,97257.59
+Enterprise brokerage,Facebook zip ads,398,970,102,40.39,25.6,70610.02
+Small team,Facebook zip ads,533,1321,132,33.59,24.8,110154.01
+Small team,Google local search,380,985,94,37.74,24.7,77406.89
+Solo agent,Google local search,419,1009,99,32.49,23.6,83370.92
+Brokerage team,Google local search,295,704,68,45.13,23.1,53201.71
+Enterprise brokerage,Google local search,167,363,38,40.13,22.8,28686.68
+Brokerage team,IDX website,176,434,36,33.15,20.5,33448.13
+Solo agent,IDX website,119,316,23,36.28,19.3,20884.41
+Small team,IDX website,240,584,44,36.19,18.3,39065.33
+Enterprise brokerage,CRM email,94,249,14,37.01,14.9,15855.77

@@ -1,0 +1,11 @@
+{
+  "campaign_start_rate": 15.3,
+  "recurring_rate": 46.0,
+  "ai_qualification_rate": 45.9,
+  "appointment_rate": 28.6,
+  "cost_per_lead": 36.4,
+  "total_revenue": 834087.73,
+  "pipeline_value": 4433052.26,
+  "top_opportunity": "AI assistant lead qualification trust loop",
+  "top_decision": "Validate"
+}

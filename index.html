@@ -6,24 +6,30 @@
   <title>Real Estate AI Growth Product Lab</title>
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body class="ai-discovery" style="--accent:#7c3aed;--bg:#f7f2ff">
-  <main class="ai-shell">
-    <header class="ai-hero">
-      <p>AI product discovery studio</p>
-      <h1>Real Estate AI Growth Product Lab</h1>
-      <span>Blends interview evidence, community feedback, product telemetry, competitive research, and prompt-test notes into PRD-ready choices.</span>
-    </header>
-    <section class="prd-grid">
-      <article class="memo"><b>01</b><h2>User Pull</h2><p>Power users want faster ideation, but community threads show low tolerance for black-box creative controls.</p></article>
-      <article class="memo"><b>02</b><h2>Edge Cases</h2><p>Prompt ambiguity, asset ownership, and revision memory are the highest-risk requirements before launch.</p></article>
-      <article class="memo"><b>03</b><h2>Roadmap Bet</h2><p>Ship a narrow feedback loop around saved prompts before expanding into a broader creative workflow suite.</p></article>
-    </section>
-    <section class="experiment-wall">
-      <h2>Launch Readout</h2>
-      <div><span>Activation lift</span><strong>+20%</strong></div>
-      <div><span>Escalation risk</span><strong>-21%</strong></div>
-      <div><span>Research hours</span><strong>-18</strong></div>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar" aria-label="Artifact navigation">
+      <div class="brand-mark">AI</div>
+      <nav>
+        <button class="nav-button active" data-view="cockpit" type="button">Cockpit</button>
+        <button class="nav-button" data-view="prd" type="button">PRD Studio</button>
+        <button class="nav-button" data-view="experiments" type="button">Experiments</button>
+      </nav>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">AI-native growth PM artifact</p>
+          <h1>Real Estate AI Growth Product Lab</h1>
+        </div>
+        <div class="decision-chip" id="decision-chip">Loading</div>
+      </header>
+
+      <section id="view-root" class="view-root" aria-live="polite"></section>
     </section>
   </main>
+
+  <script src="src/app.js"></script>
 </body>
 </html>

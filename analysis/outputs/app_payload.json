@@ -1,0 +1,507 @@
+{
+  "summary": {
+    "campaign_start_rate": 15.3,
+    "recurring_rate": 46.0,
+    "ai_qualification_rate": 45.9,
+    "appointment_rate": 28.6,
+    "cost_per_lead": 36.4,
+    "total_revenue": 834087.73,
+    "pipeline_value": 4433052.26,
+    "top_opportunity": "AI assistant lead qualification trust loop",
+    "top_decision": "Validate"
+  },
+  "opportunities": [
+    {
+      "opportunity_id": "OPP-002",
+      "name": "AI assistant lead qualification trust loop",
+      "surface": "Activation",
+      "persona": "Team lead",
+      "problem": "Teams want AI follow-up, but need to see why a lead was scored, routed, and scheduled before they trust it.",
+      "bet": "Add a transparent AI summary, next-best action, and correction control on every new paid lead.",
+      "north_star": "ai_qualified_to_appointment_rate",
+      "owner": "AI Product",
+      "priority_score": 67.3,
+      "campaign_start_rate": 15.1,
+      "recurring_rate": 45.4,
+      "ai_qualification_rate": 44.6,
+      "appointment_rate": 27.6,
+      "cost_per_lead": 37.41,
+      "revenue_per_campaign": 185.67,
+      "pipeline_value": 708017.88,
+      "research_signals": 16,
+      "severe_signals": 8,
+      "routing_gaps_per_day": 2.0,
+      "recommended_decision": "Validate"
+    },
+    {
+      "opportunity_id": "OPP-001",
+      "name": "Campaign calculator to checkout handoff",
+      "surface": "Acquisition",
+      "persona": "Solo agent",
+      "problem": "Agents can estimate campaign volume but hesitate when setup asks for budget, zip code, and recurring terms at once.",
+      "bet": "Turn the calculator result into a guided checkout path with plain-language assumptions and editable defaults.",
+      "north_star": "calculator_to_campaign_start_rate",
+      "owner": "Growth PM",
+      "priority_score": 66.9,
+      "campaign_start_rate": 14.8,
+      "recurring_rate": 48.1,
+      "ai_qualification_rate": 47.0,
+      "appointment_rate": 30.3,
+      "cost_per_lead": 33.99,
+      "revenue_per_campaign": 200.97,
+      "pipeline_value": 986394.37,
+      "research_signals": 10,
+      "severe_signals": 6,
+      "routing_gaps_per_day": 0.8,
+      "recommended_decision": "Validate"
+    },
+    {
+      "opportunity_id": "OPP-005",
+      "name": "Seller lead nurture prototype",
+      "surface": "Expansion",
+      "persona": "Listing-focused agent",
+      "problem": "Seller leads need a different AI conversation pattern than buyer leads, especially when no active listing exists.",
+      "bet": "Prototype a seller-intent nurture sequence with market-value prompts and appointment-booking escalation.",
+      "north_star": "seller_lead_consult_booked_rate",
+      "owner": "AI Product",
+      "priority_score": 62.1,
+      "campaign_start_rate": 13.5,
+      "recurring_rate": 45.7,
+      "ai_qualification_rate": 43.2,
+      "appointment_rate": 27.3,
+      "cost_per_lead": 41.01,
+      "revenue_per_campaign": 189.3,
+      "pipeline_value": 505110.27,
+      "research_signals": 14,
+      "severe_signals": 7,
+      "routing_gaps_per_day": 0.7,
+      "recommended_decision": "Validate"
+    },
+    {
+      "opportunity_id": "OPP-003",
+      "name": "Recurring campaign setup guardrails",
+      "surface": "Monetization",
+      "persona": "Broker admin",
+      "problem": "Admins want recurring local lead generation, but need spend controls before approving always-on campaigns.",
+      "bet": "Ship market share controls, monthly budget caps, and renewal alerts inside the recurring campaign flow.",
+      "north_star": "first_month_to_recurring_rate",
+      "owner": "Revenue Systems",
+      "priority_score": 60.6,
+      "campaign_start_rate": 14.5,
+      "recurring_rate": 42.6,
+      "ai_qualification_rate": 45.6,
+      "appointment_rate": 26.8,
+      "cost_per_lead": 41.18,
+      "revenue_per_campaign": 175.71,
+      "pipeline_value": 576383.31,
+      "research_signals": 20,
+      "severe_signals": 6,
+      "routing_gaps_per_day": 0.7,
+      "recommended_decision": "Validate"
+    },
+    {
+      "opportunity_id": "OPP-004",
+      "name": "Lead routing readiness check",
+      "surface": "Activation",
+      "persona": "Operations manager",
+      "problem": "Leads lose value when routing rules, CRM ownership, and AI follow-up settings are incomplete before launch.",
+      "bet": "Block campaign launch only on critical routing gaps and create a one-click readiness checklist for warnings.",
+      "north_star": "lead_to_first_action_within_15m_rate",
+      "owner": "Product Ops",
+      "priority_score": 59.9,
+      "campaign_start_rate": 16.1,
+      "recurring_rate": 44.4,
+      "ai_qualification_rate": 46.8,
+      "appointment_rate": 27.4,
+      "cost_per_lead": 34.38,
+      "revenue_per_campaign": 184.2,
+      "pipeline_value": 666571.76,
+      "research_signals": 15,
+      "severe_signals": 9,
+      "routing_gaps_per_day": 1.9,
+      "recommended_decision": "Instrument first"
+    },
+    {
+      "opportunity_id": "OPP-006",
+      "name": "Self-serve onboarding instrumentation",
+      "surface": "Acquisition",
+      "persona": "New customer",
+      "problem": "Product managers cannot see which setup step blocks new self-serve campaign buyers without cleaner event coverage.",
+      "bet": "Standardize funnel events from calculator view through AI assistant activation and renewal setup.",
+      "north_star": "instrumented_funnel_coverage",
+      "owner": "Analytics",
+      "priority_score": 57.3,
+      "campaign_start_rate": 17.3,
+      "recurring_rate": 48.0,
+      "ai_qualification_rate": 47.0,
+      "appointment_rate": 30.1,
+      "cost_per_lead": 33.4,
+      "revenue_per_campaign": 187.53,
+      "pipeline_value": 990574.67,
+      "research_signals": 21,
+      "severe_signals": 9,
+      "routing_gaps_per_day": 2.0,
+      "recommended_decision": "Instrument first"
+    }
+  ],
+  "cohorts": [
+    {
+      "customer_segment": "Brokerage team",
+      "channel": "Facebook zip ads",
+      "campaign_starts": 604,
+      "leads": 1406,
+      "appointments": 165,
+      "cost_per_lead": 31.09,
+      "appointment_yield": 27.3,
+      "revenue": 119464.6
+    },
+    {
+      "customer_segment": "Solo agent",
+      "channel": "Facebook zip ads",
+      "campaign_starts": 477,
+      "leads": 1159,
+      "appointments": 124,
+      "cost_per_lead": 36.46,
+      "appointment_yield": 26.0,
+      "revenue": 97257.59
+    },
+    {
+      "customer_segment": "Enterprise brokerage",
+      "channel": "Facebook zip ads",
+      "campaign_starts": 398,
+      "leads": 970,
+      "appointments": 102,
+      "cost_per_lead": 40.39,
+      "appointment_yield": 25.6,
+      "revenue": 70610.02
+    },
+    {
+      "customer_segment": "Small team",
+      "channel": "Facebook zip ads",
+      "campaign_starts": 533,
+      "leads": 1321,
+      "appointments": 132,
+      "cost_per_lead": 33.59,
+      "appointment_yield": 24.8,
+      "revenue": 110154.01
+    },
+    {
+      "customer_segment": "Small team",
+      "channel": "Google local search",
+      "campaign_starts": 380,
+      "leads": 985,
+      "appointments": 94,
+      "cost_per_lead": 37.74,
+      "appointment_yield": 24.7,
+      "revenue": 77406.89
+    },
+    {
+      "customer_segment": "Solo agent",
+      "channel": "Google local search",
+      "campaign_starts": 419,
+      "leads": 1009,
+      "appointments": 99,
+      "cost_per_lead": 32.49,
+      "appointment_yield": 23.6,
+      "revenue": 83370.92
+    },
+    {
+      "customer_segment": "Brokerage team",
+      "channel": "Google local search",
+      "campaign_starts": 295,
+      "leads": 704,
+      "appointments": 68,
+      "cost_per_lead": 45.13,
+      "appointment_yield": 23.1,
+      "revenue": 53201.71
+    },
+    {
+      "customer_segment": "Enterprise brokerage",
+      "channel": "Google local search",
+      "campaign_starts": 167,
+      "leads": 363,
+      "appointments": 38,
+      "cost_per_lead": 40.13,
+      "appointment_yield": 22.8,
+      "revenue": 28686.68
+    },
+    {
+      "customer_segment": "Brokerage team",
+      "channel": "IDX website",
+      "campaign_starts": 176,
+      "leads": 434,
+      "appointments": 36,
+      "cost_per_lead": 33.15,
+      "appointment_yield": 20.5,
+      "revenue": 33448.13
+    },
+    {
+      "customer_segment": "Solo agent",
+      "channel": "IDX website",
+      "campaign_starts": 119,
+      "leads": 316,
+      "appointments": 23,
+      "cost_per_lead": 36.28,
+      "appointment_yield": 19.3,
+      "revenue": 20884.41
+    },
+    {
+      "customer_segment": "Small team",
+      "channel": "IDX website",
+      "campaign_starts": 240,
+      "leads": 584,
+      "appointments": 44,
+      "cost_per_lead": 36.19,
+      "appointment_yield": 18.3,
+      "revenue": 39065.33
+    },
+    {
+      "customer_segment": "Enterprise brokerage",
+      "channel": "CRM email",
+      "campaign_starts": 94,
+      "leads": 249,
+      "appointments": 14,
+      "cost_per_lead": 37.01,
+      "appointment_yield": 14.9,
+      "revenue": 15855.77
+    }
+  ],
+  "themes": [
+    {
+      "theme": "measurement gap",
+      "signals": 16
+    },
+    {
+      "theme": "routing readiness",
+      "signals": 15
+    },
+    {
+      "theme": "AI follow-up trust",
+      "signals": 14
+    },
+    {
+      "theme": "budget confidence",
+      "signals": 12
+    },
+    {
+      "theme": "lead quality clarity",
+      "signals": 11
+    },
+    {
+      "theme": "seller intent",
+      "signals": 10
+    },
+    {
+      "theme": "setup complexity",
+      "signals": 9
+    },
+    {
+      "theme": "recurring billing",
+      "signals": 9
+    }
+  ],
+  "experiments": [
+    {
+      "experiment_id": "EXP-001",
+      "opportunity_id": "OPP-001",
+      "name": "Calculator result handoff",
+      "hypothesis": "If the campaign estimate becomes an editable checkout summary, more users will start a paid campaign.",
+      "primary_metric": "calculator_to_campaign_start_rate",
+      "baseline": 0.248,
+      "result": 0.319,
+      "uplift_pct": 28.6,
+      "guardrail_metric": "cost_per_started_campaign",
+      "sample_size_proxy": 1329,
+      "confidence": 0.91,
+      "decision": "Ship",
+      "learning": "Guided summary lifted campaign starts without increasing cost per start."
+    },
+    {
+      "experiment_id": "EXP-002",
+      "opportunity_id": "OPP-002",
+      "name": "AI reason card",
+      "hypothesis": "If each AI-qualified lead includes why it was scored, teams will trust the follow-up and book more appointments.",
+      "primary_metric": "ai_qualified_to_appointment_rate",
+      "baseline": 0.312,
+      "result": 0.389,
+      "uplift_pct": 24.7,
+      "guardrail_metric": "manual_override_rate",
+      "sample_size_proxy": 2374,
+      "confidence": 0.91,
+      "decision": "Ship",
+      "learning": "Reason cards reduced overrides and increased appointments from AI-qualified leads."
+    },
+    {
+      "experiment_id": "EXP-003",
+      "opportunity_id": "OPP-003",
+      "name": "Budget guardrail preview",
+      "hypothesis": "If admins can preview monthly caps and renewal alerts, more first-time buyers will approve recurring campaigns.",
+      "primary_metric": "first_month_to_recurring_rate",
+      "baseline": 0.462,
+      "result": 0.536,
+      "uplift_pct": 16.0,
+      "guardrail_metric": "support_contact_rate",
+      "sample_size_proxy": 1191,
+      "confidence": 0.69,
+      "decision": "Iterate",
+      "learning": "Recurring conversion moved, but admins still asked support to explain market share."
+    },
+    {
+      "experiment_id": "EXP-004",
+      "opportunity_id": "OPP-004",
+      "name": "Launch readiness checklist",
+      "hypothesis": "If only critical gaps block launch, teams will fix routing issues faster without abandoning setup.",
+      "primary_metric": "lead_to_first_action_within_15m_rate",
+      "baseline": 0.583,
+      "result": 0.671,
+      "uplift_pct": 15.1,
+      "guardrail_metric": "campaign_abandonment_rate",
+      "sample_size_proxy": 1833,
+      "confidence": 0.85,
+      "decision": "Ship",
+      "learning": "Readiness checklist lifted first action speed while keeping abandonment flat."
+    },
+    {
+      "experiment_id": "EXP-005",
+      "opportunity_id": "OPP-005",
+      "name": "Seller intent prompt path",
+      "hypothesis": "If seller leads receive market-value prompts, listing consultation booking should improve.",
+      "primary_metric": "seller_lead_consult_booked_rate",
+      "baseline": 0.194,
+      "result": 0.238,
+      "uplift_pct": 22.7,
+      "guardrail_metric": "opt_out_rate",
+      "sample_size_proxy": 1499,
+      "confidence": 0.7,
+      "decision": "Test next",
+      "learning": "Prototype prompt needs more copy review before controlled beta."
+    },
+    {
+      "experiment_id": "EXP-006",
+      "opportunity_id": "OPP-006",
+      "name": "Funnel instrumentation contract",
+      "hypothesis": "If setup events use a consistent naming contract, PMs can debug activation drop-off without custom analysis.",
+      "primary_metric": "instrumented_funnel_coverage",
+      "baseline": 0.71,
+      "result": 0.93,
+      "uplift_pct": 31.0,
+      "guardrail_metric": "event_duplicate_rate",
+      "sample_size_proxy": 1646,
+      "confidence": 0.81,
+      "decision": "Ship",
+      "learning": "Coverage cleared the threshold and duplicate events stayed below guardrail."
+    },
+    {
+      "experiment_id": "EXP-007",
+      "opportunity_id": "OPP-002",
+      "name": "AI handoff copy variant",
+      "hypothesis": "If the AI assistant explains when a human should take over, users will enable automation more often.",
+      "primary_metric": "ai_assistant_enablement_rate",
+      "baseline": 0.602,
+      "result": 0.655,
+      "uplift_pct": 8.8,
+      "guardrail_metric": "agent_confusion_score",
+      "sample_size_proxy": 2223,
+      "confidence": 0.77,
+      "decision": "Iterate",
+      "learning": "Enablement improved, but confusion stayed high for brokerage teams."
+    },
+    {
+      "experiment_id": "EXP-008",
+      "opportunity_id": "OPP-001",
+      "name": "Zip-code market share explainer",
+      "hypothesis": "If the setup flow explains local audience share with examples, budget confidence should improve.",
+      "primary_metric": "checkout_completion_rate",
+      "baseline": 0.338,
+      "result": 0.374,
+      "uplift_pct": 10.7,
+      "guardrail_metric": "time_to_checkout_minutes",
+      "sample_size_proxy": 1654,
+      "confidence": 0.77,
+      "decision": "Test next",
+      "learning": "Design is ready, but copy needs legal and ads-policy review."
+    }
+  ],
+  "prdCards": [
+    {
+      "opportunity_id": "OPP-002",
+      "name": "AI assistant lead qualification trust loop",
+      "problem": "Teams want AI follow-up, but need to see why a lead was scored, routed, and scheduled before they trust it.",
+      "bet": "Add a transparent AI summary, next-best action, and correction control on every new paid lead.",
+      "north_star": "ai_qualified_to_appointment_rate",
+      "target_user": "Team lead",
+      "acceptance_criteria": [
+        "Event coverage captures the north-star metric across calculator, campaign, AI follow-up, appointment, and recurring setup stages.",
+        "The primary flow recommends the next step, owner, and setup action without requiring a support handoff.",
+        "The user can see the reason, confidence, and correction path before AI follow-up or paid campaign changes take effect.",
+        "The PM readout can be segmented by customer type, channel, market, and weekly cohort."
+      ],
+      "prototype_prompt": "Draft a low-fidelity prototype for AI assistant lead qualification trust loop that addresses this user problem: Teams want AI follow-up, but need to see why a lead was scored, routed, and scheduled before they trust it.",
+      "risks": [
+        "AI trust",
+        "ads policy",
+        "routing data quality"
+      ]
+    },
+    {
+      "opportunity_id": "OPP-001",
+      "name": "Campaign calculator to checkout handoff",
+      "problem": "Agents can estimate campaign volume but hesitate when setup asks for budget, zip code, and recurring terms at once.",
+      "bet": "Turn the calculator result into a guided checkout path with plain-language assumptions and editable defaults.",
+      "north_star": "calculator_to_campaign_start_rate",
+      "target_user": "Solo agent",
+      "acceptance_criteria": [
+        "Event coverage captures the north-star metric across calculator, campaign, AI follow-up, appointment, and recurring setup stages.",
+        "The primary flow recommends the next step, owner, and setup action without requiring a support handoff.",
+        "The user can see the reason, confidence, and correction path before AI follow-up or paid campaign changes take effect.",
+        "The PM readout can be segmented by customer type, channel, market, and weekly cohort."
+      ],
+      "prototype_prompt": "Draft a low-fidelity prototype for Campaign calculator to checkout handoff that addresses this user problem: Agents can estimate campaign volume but hesitate when setup asks for budget, zip code, and recurring terms at once.",
+      "risks": [
+        "ads policy",
+        "pricing clarity",
+        "routing data quality"
+      ]
+    },
+    {
+      "opportunity_id": "OPP-005",
+      "name": "Seller lead nurture prototype",
+      "problem": "Seller leads need a different AI conversation pattern than buyer leads, especially when no active listing exists.",
+      "bet": "Prototype a seller-intent nurture sequence with market-value prompts and appointment-booking escalation.",
+      "north_star": "seller_lead_consult_booked_rate",
+      "target_user": "Listing-focused agent",
+      "acceptance_criteria": [
+        "Event coverage captures the north-star metric across calculator, campaign, AI follow-up, appointment, and recurring setup stages.",
+        "The primary flow recommends the next step, owner, and setup action without requiring a support handoff.",
+        "The user can see the reason, confidence, and correction path before AI follow-up or paid campaign changes take effect.",
+        "The PM readout can be segmented by customer type, channel, market, and weekly cohort."
+      ],
+      "prototype_prompt": "Draft a low-fidelity prototype for Seller lead nurture prototype that addresses this user problem: Seller leads need a different AI conversation pattern than buyer leads, especially when no active listing exists.",
+      "risks": [
+        "AI trust",
+        "ads policy",
+        "routing data quality"
+      ]
+    },
+    {
+      "opportunity_id": "OPP-003",
+      "name": "Recurring campaign setup guardrails",
+      "problem": "Admins want recurring local lead generation, but need spend controls before approving always-on campaigns.",
+      "bet": "Ship market share controls, monthly budget caps, and renewal alerts inside the recurring campaign flow.",
+      "north_star": "first_month_to_recurring_rate",
+      "target_user": "Broker admin",
+      "acceptance_criteria": [
+        "Event coverage captures the north-star metric across calculator, campaign, AI follow-up, appointment, and recurring setup stages.",
+        "The primary flow recommends the next step, owner, and setup action without requiring a support handoff.",
+        "The user can see the reason, confidence, and correction path before AI follow-up or paid campaign changes take effect.",
+        "The PM readout can be segmented by customer type, channel, market, and weekly cohort."
+      ],
+      "prototype_prompt": "Draft a low-fidelity prototype for Recurring campaign setup guardrails that addresses this user problem: Admins want recurring local lead generation, but need spend controls before approving always-on campaigns.",
+      "risks": [
+        "AI trust",
+        "pricing clarity",
+        "routing data quality"
+      ]
+    }
+  ]
+}
